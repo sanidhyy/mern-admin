@@ -32,7 +32,7 @@
     "@reduxjs/toolkit": "^2.14.0",
     "@testing-library/jest-dom": "^5.14.1",
     "@testing-library/react": "^13.0.0",
-    "@testing-library/user-event": "^14.6.10",
+    "@testing-library/user-event": "^14.6.15",
     "react": "^18.2.0",
     "react-datepicker": "^8.3.0",
     "react-dom": "^18.2.0",
