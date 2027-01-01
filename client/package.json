@@ -28,7 +28,7 @@
     "@nivo/core": "^0.80.0",
     "@nivo/geo": "^0.80.0",
     "@nivo/line": "^0.99.0",
-    "@nivo/pie": "^0.80.0",
+    "@nivo/pie": "^0.99.0",
     "@reduxjs/toolkit": "^2.14.0",
     "@testing-library/jest-dom": "^5.14.1",
     "@testing-library/react": "^13.0.0",
